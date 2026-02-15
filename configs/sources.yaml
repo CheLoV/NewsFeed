@@ -1,0 +1,53 @@
+app:
+  db_path: "data/app.db"
+
+sources:
+  - type: whatsapp
+    name: "wa_groups_v1"
+    enabled: true
+
+    # Playwright persistent profile dir (relative to project root)
+    profile_dir: "pw_wa_profile"
+
+    headless: false
+    poll_interval_sec: 300
+
+    # Used only if source_state has no cursor yet for a group
+    initial_since: "2026-01-22 10:00:00"
+
+    # ✅ Fixed group list (as requested)
+    groups:
+      - "MEA PropTech Collective"
+      - "PropTech DXB // Members"
+      - "Contech DXB  // Members"
+      - "Contech DXB Business Group"
+      - "PropTech Business Group"
+  - type: linkedin_company
+    name: "linkedin_companies_v1"
+    enabled: true
+    profile_dir: "pw_li_profile"
+    headless: false
+    poll_interval_sec: 3600
+    initial_since: "2025-12-01 10:00:00"
+
+    companies:
+      - name: "BuiltWorlds"
+        url: "https://www.linkedin.com/company/builtworlds/"
+
+  - type: rss
+    name: "rss_news_v1"
+    enabled: true
+
+    poll_interval_sec: 3600
+
+    feeds:
+      - name: "ConstructionDive"
+        url: "https://www.constructiondive.com/feeds/news/"
+    expand:
+      enabled: true
+      mode: article
+
+
+debug:
+  samples: false
+  summary_per_group: true

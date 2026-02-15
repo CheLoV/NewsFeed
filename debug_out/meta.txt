@@ -1,0 +1,3 @@
+final_url: https://www.constructiondive.com/news/construction-materials-costs-increase-gordian/810419/
+title: After years of stability, construction materials costs are heating up again
+text_len: 4719

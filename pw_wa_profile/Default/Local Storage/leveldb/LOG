@@ -1,0 +1,6 @@
+2026/02/15-21:11:13.248 cfb8 Reusing MANIFEST C:\Scripts\NewsFeed\NewsFeed\pw_wa_profile\Default\Local Storage\leveldb/MANIFEST-000001
+2026/02/15-21:11:13.262 cfb8 Recovering log #111
+2026/02/15-21:11:13.267 cfb8 Reusing old log C:\Scripts\NewsFeed\NewsFeed\pw_wa_profile\Default\Local Storage\leveldb/000111.log 
+2026/02/15-21:24:16.001 718 Level-0 table #115: started
+2026/02/15-21:24:16.005 718 Level-0 table #115: 16228 bytes OK
+2026/02/15-21:24:16.007 718 Delete type=0 #111
